@@ -29,6 +29,7 @@ We work across multiple areas of technical education and student career developm
 * 🧑‍💻 Hands-on Project-Based Learning
 * 🏫 Institutional & Campus Programs
 * 🤝 Industry & Corporate Collaborations
+* 🛠️ Developers on Demand for individuals & small businesses *(launching soon)*
 
 Our programs cover areas including:
 
@@ -41,6 +42,18 @@ Our programs cover areas including:
 * Mobile Development
 * Data Science
 * Competitive Programming
+
+---
+
+## matriXO On-Demand *(coming soon)*
+
+A vetted developer for your project, when you need one — for individuals, founders and small businesses.
+
+* 🔧 **Fix** — on-call help for bugs, outages and small changes
+* 🏗️ **Build** — websites and apps at a fixed price, paid by milestone
+* 🔁 **Care** — monthly plans that keep your site or app running
+
+Launching first in **Hyderabad**. Want early access? Write to [hello@matrixo.in](mailto:hello@matrixo.in).
 
 ---
 
